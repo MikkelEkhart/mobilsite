@@ -1,0 +1,84 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-block: 2rem;
+  border: 2px solid rgb(58, 89, 198);
+  border-radius: 8px;
+  padding: 4px;
+}
+@font-face {
+  font-family: minfont;
+  src: url(./fonts/abhayalibre-regular-webfont.woff2) format("woff"),
+    url(./fonts/abhayalibre-semibold-webfont.woff2) format("woff2");
+}
+
+h1 {
+  font-family: "Geo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 4rem;
+  color: white;
+  background-color: #4e5eba;
+  -webkit-text-stroke: 2px #2ac2fa;
+  overflow-wrap: break-word;
+  text-wrap: wrap;
+  border-radius: 40px;
+  display: inline-block;
+  padding: 10px 20px;
+}
+h2 {
+  font-family: "Pridi", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  color: rgb(0, 110, 255);
+  -webkit-text-stroke: black 1px;
+  margin-top: 1.2rem;
+}
+h3 {
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+p {
+  font-family: minfont;
+  margin-block: 0.8rem;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.d1 dt {
+  background-color: rgb(108, 165, 222);
+  color: white;
+  padding: 10px;
+}
+.d1 dd {
+  margin-left: 1rem;
+  padding: 10px;
+}
+.d1 {
+  border: 2px solid rgb(58, 89, 198);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+main {
+  padding: 10px;
+}
+header {
+  background-color: rgb(196, 237, 251);
+}
+footer {
+  background-color: rgb(196, 237, 251);
+  padding: 10px;
+}
+body {
+  background-color: lightcyan;
+}
